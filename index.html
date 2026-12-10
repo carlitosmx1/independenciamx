@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Independencia de México (1810–1821)</title>
+<meta name="description" content="Causas, cronología, personajes y datos clave de la Independencia de México.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--perg:#f4ead5;--claro:#fbf6ea;--verde:#1f4a35;--rojo:#a8432a;--oro:#b8912f;--tinta:#2b241c}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{background:var(--perg);color:var(--tinta);font:1.08rem/1.65 'Source Sans 3',system-ui,sans-serif}
+h1,h2,h3,.num{font-family:'Playfair Display',Georgia,serif;line-height:1.15}
+nav{position:fixed;inset:0 0 auto;z-index:9;background:var(--verde);border-bottom:3px solid var(--oro);display:flex;justify-content:space-between;align-items:center;padding:0 5vw;min-height:60px;flex-wrap:wrap}
+nav a{color:var(--claro);text-decoration:none;padding:8px 12px;display:inline-block}
+nav a:hover,nav a.on{color:#f0cd6e}
+#menu{display:none;background:none;border:1px solid var(--oro);color:var(--claro);padding:6px 12px;font:inherit}
+header{min-height:100svh;display:grid;place-content:center;justify-items:center;text-align:center;padding:90px 6vw 40px;background:radial-gradient(circle,var(--claro),var(--perg) 55%,#e3d0a8)}
+header svg{width:110px;animation:sube 1s both}
+h1{font-size:clamp(2.6rem,8vw,6rem);color:var(--verde);max-width:14ch;animation:sube 1s .15s both}
+h1 em{color:var(--rojo);display:block;font-size:.65em}
+header p{max-width:36em;margin:22px 0 30px;font-size:1.25rem;animation:sube 1s .3s both}
+@keyframes sube{from{opacity:0;transform:translateY(24px)}}
+.btn{background:var(--rojo);color:#fff;border:0;border-radius:3px;padding:14px 28px;font:600 1rem 'Source Sans 3',sans-serif;text-decoration:none;cursor:pointer;box-shadow:0 0 0 3px var(--perg),0 0 0 4px var(--oro)}
+section{padding:80px max(6vw,calc(50% - 540px))}
+section:nth-of-type(even){background:var(--claro)}
+h2{font-size:clamp(2rem,5vw,3rem);color:var(--verde);margin-bottom:30px}
+h2::after{content:"◆";display:block;color:var(--oro);font-size:1rem;margin-top:8px}
+h3{font-size:1.3rem;margin-bottom:8px;color:var(--rojo)}
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:var(--perg);border:1px solid #d6bf8a;border-top:4px solid var(--oro);padding:24px;transition:transform .25s,box-shadow .25s}
+section:nth-of-type(odd) .card{background:var(--claro)}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 28px #4a361a26}
+.ico{font-size:1.8rem;display:block}
+.lead{max-width:44em;margin-bottom:28px}
+.tl{border-left:3px solid var(--oro);margin-left:8px}
+details{position:relative;margin:0 0 16px 26px;background:var(--perg);border:1px solid #d6bf8a;padding:16px 20px}
+details::before{content:"";position:absolute;left:-36px;top:22px;width:11px;height:11px;background:var(--rojo);border:3px solid var(--claro);border-radius:50%}
+summary{cursor:pointer;font:600 1.2rem 'Playfair Display',Georgia,serif}
+summary small{display:block;font:600 .9rem 'Source Sans 3',sans-serif;color:var(--rojo)}
+details p{margin-top:10px}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.filtros button{border:1px solid var(--verde);background:none;color:var(--verde);border-radius:30px;padding:7px 18px;font:inherit;cursor:pointer}
+.filtros button[aria-pressed=true]{background:var(--verde);color:#fff}
+.ini{width:62px;height:62px;border-radius:50%;background:var(--verde);color:#f0cd6e;border:3px double var(--oro);display:grid;place-items:center;font:600 1.3rem 'Playfair Display',serif;margin-bottom:14px}
+.rol{font-weight:600;font-size:.95rem;margin-bottom:8px}
+[hidden]{display:none!important}
+.centro{text-align:center;margin-top:30px}
+.num{font-size:2.4rem;color:var(--verde);display:block}
+footer{background:var(--verde);color:var(--claro);text-align:center;padding:40px 6vw;border-top:4px solid var(--oro)}
+footer a{color:#f0cd6e;margin:0 10px;display:inline-block}
+@media(max-width:760px){#menu{display:block}nav ul{display:none;width:100%;padding-bottom:10px}nav ul.abierto{display:block}section{padding-top:56px;padding-bottom:56px}}
+nav ul{list-style:none}@media(min-width:761px){nav ul{display:flex}}
+</style>
+</head>
+<body>
+<nav aria-label="Principal">
+<a href="#inicio"><b>★ 1810–1821</b></a>
+<button id="menu" aria-expanded="false">☰ Menú</button>
+<ul><li><a href="#historia">Historia</a></li><li><a href="#linea">Línea del tiempo</a></li><li><a href="#personajes">Personajes</a></li><li><a href="#datos">Datos clave</a></li></ul>
+</nav>
+
+<header id="inicio">
+<svg viewBox="0 0 100 100" fill="none" stroke="#b8912f" stroke-width="3" role="img" aria-label="Campana"><circle cx="50" cy="50" r="46"/><path d="M28 68h44c-8-8-6-18-8-28-2-18-26-18-28 0-2 10 0 20-8 28zM50 27v-9"/><circle cx="50" cy="75" r="5" fill="#a8432a"/></svg>
+<h1>Independencia de México <em>(1810–1821)</em></h1>
+<p>Once años de lucha que transformaron a un virreinato en una nación soberana.</p>
+<a class="btn" href="#linea">Explorar la línea del tiempo ↓</a>
+</header>
+
+<main>
+<section id="historia">
+<h2>Historia y contexto</h2>
+<p class="lead">A inicios del siglo XIX, la Nueva España era rica pero profundamente desigual. En 1808, la invasión de Napoleón a España provocó una crisis de gobierno que abrió el debate: ¿quién debía mandar?</p>
+<div class="grid">
+<article class="card"><span class="ico">⚖️</span><h3>Desigualdad social</h3><p>La riqueza y los altos cargos se concentraban en pocas manos, sobre todo de españoles peninsulares.</p></article>
+<article class="card"><span class="ico">👥</span><h3>Sistema de castas</h3><p>El origen determinaba derechos y oportunidades. Indígenas, afrodescendientes y castas sufrían las mayores cargas.</p></article>
+<article class="card"><span class="ico">👑</span><h3>Reformas borbónicas</h3><p>La Corona elevó la recaudación, centralizó el poder y desplazó a muchos criollos.</p></article>
+<article class="card"><span class="ico">💡</span><h3>Ilustración</h3><p>Ideas de libertad, razón y soberanía popular circularon entre lectores y tertulias.</p></article>
+<article class="card"><span class="ico">🌎</span><h3>Otras revoluciones</h3><p>Estados Unidos, Francia y Haití mostraron que el orden establecido podía cambiar.</p></article>
+</div>
+<h2 style="margin-top:60px">Del levantamiento a la consumación</h2>
+<div class="grid">
+<article class="card"><h3>Inicio (1810–1811)</h3><p>Hidalgo encabeza un levantamiento popular. Tras rápidos avances, los primeros líderes son capturados y ejecutados.</p></article>
+<article class="card"><h3>Organización (1811–1815)</h3><p>Morelos da al movimiento disciplina militar y un proyecto político.</p></article>
+<article class="card"><h3>Resistencia (1815–1820)</h3><p>La lucha continúa en guerrillas regionales, con Vicente Guerrero en el sur.</p></article>
+<article class="card"><h3>Consumación (1821)</h3><p>Iturbide y Guerrero se alían. El Ejército Trigarante logra la independencia.</p></article>
+</div>
+</section>
+
+<section id="linea">
+<h2>Línea del tiempo</h2>
+<p class="lead">Toca cada acontecimiento para conocer más.</p>
+<div class="tl">
+<details open><summary><small>16 de septiembre de 1810</small>🔔 El Grito de Dolores</summary><p>Descubierta la conspiración de Querétaro, Miguel Hidalgo convoca al pueblo de Dolores a levantarse contra el mal gobierno.</p></details>
+<details><summary><small>28 de septiembre de 1810</small>🏛️ Toma de la Alhóndiga de Granaditas</summary><p>Los insurgentes toman este granero fortificado en Guanajuato. La batalla fue muy violenta y dejó numerosas víctimas, también civiles.</p></details>
+<details><summary><small>14 de septiembre de 1813</small>📜 Congreso de Chilpancingo</summary><p>Morelos presenta los <i>Sentimientos de la Nación</i>: independencia, soberanía popular, fin de la esclavitud y de las castas. El 6 de noviembre se firma el Acta de Independencia.</p></details>
+<details><summary><small>1815–1820</small>⛰️ Resistencia insurgente</summary><p>Tras la ejecución de Morelos, Guerrero, Guadalupe Victoria y otros mantienen viva la causa. En 1817 destaca la expedición de Francisco Xavier Mina.</p></details>
+<details><summary><small>24 de febrero de 1821</small>🤝 Plan de Iguala</summary><p>Propone tres garantías: religión católica, independencia y unión. En agosto, los Tratados de Córdoba reconocen la independencia, aunque España los rechazó después.</p></details>
+<details><summary><small>27 de septiembre de 1821</small>🇲🇽 Entrada del Ejército Trigarante</summary><p>El ejército entra a la Ciudad de México y concluye la guerra. Al día siguiente se firma el Acta de Independencia del Imperio Mexicano.</p></details>
+</div>
+</section>
+
+<section id="personajes">
+<h2>Personajes principales</h2>
+<div class="filtros" role="group" aria-label="Filtrar personajes">
+<button data-f="todos" aria-pressed="true">Todos</button><button data-f="inicio" aria-pressed="false">Inicio</button><button data-f="mujeres" aria-pressed="false">Mujeres</button><button data-f="militar" aria-pressed="false">Mando militar</button><button data-f="final" aria-pressed="false">Consumación</button>
+</div>
+<div class="grid">
+<article class="card p" data-c="inicio militar"><div class="ini">MH</div><h3>Miguel Hidalgo</h3><p class="rol">Iniciador del movimiento</p><p>Sacerdote que convocó al levantamiento y decretó la abolición de la esclavitud.</p></article>
+<article class="card p" data-c="militar"><div class="ini">JM</div><h3>José María Morelos</h3><p class="rol">Siervo de la Nación</p><p>Estratega y autor de los <i>Sentimientos de la Nación</i>.</p></article>
+<article class="card p" data-c="inicio mujeres"><div class="ini">JO</div><h3>Josefa Ortiz de Domínguez</h3><p class="rol">Conspiradora de Querétaro</p><p>Su aviso de que el plan había sido descubierto permitió adelantar el levantamiento.</p></article>
+<article class="card p" data-c="mujeres"><div class="ini">LV</div><h3>Leona Vicario</h3><p class="rol">Informante y periodista</p><p>Financió la causa, envió información y colaboró en la prensa insurgente.</p></article>
+<article class="card p" data-c="militar final"><div class="ini">VG</div><h3>Vicente Guerrero</h3><p class="rol">Líder de la resistencia</p><p>Sostuvo la lucha en el sur y pactó la unión que llevó a la consumación.</p></article>
+<article class="card p" data-c="inicio militar"><div class="ini">IA</div><h3>Ignacio Allende</h3><p class="rol">Capitán insurgente</p><p>Militar de la conspiración que aportó experiencia a las primeras campañas.</p></article>
+<article class="card p extra" data-c="final militar" hidden><div class="ini">AI</div><h3>Agustín de Iturbide</h3><p class="rol">Jefe del Ejército Trigarante</p><p>Combatió a los insurgentes y después proclamó el Plan de Iguala. Fue emperador en 1822.</p></article>
+<article class="card p extra" data-c="militar final" hidden><div class="ini">GV</div><h3>Guadalupe Victoria</h3><p class="rol">Insurgente y primer presidente</p><p>Resistió en Veracruz y en 1824 encabezó la República.</p></article>
+<article class="card p extra" data-c="mujeres" hidden><div class="ini">GB</div><h3>Gertrudis Bocanegra</h3><p class="rol">Enlace insurgente</p><p>Llevó mensajes y apoyó la causa en Michoacán. Fue fusilada en 1817.</p></article>
+</div>
+<div class="centro"><button class="btn" id="mas" aria-expanded="false">Ver más personajes</button></div>
+</section>
+
+<section id="datos">
+<h2>Datos clave</h2>
+<div class="grid">
+<div class="card"><span class="num">1810</span>Inicio de la guerra con el Grito de Dolores.</div>
+<div class="card"><span class="num">1821</span>Consumación de la independencia.</div>
+<div class="card"><span class="num">11</span>Años de lucha.</div>
+<div class="card"><h3>📜 Documentos</h3><p><i>Sentimientos de la Nación</i> (1813), Constitución de Apatzingán (1814), Plan de Iguala y Tratados de Córdoba (1821).</p></div>
+<div class="card"><h3>🔑 Conceptos</h3><p><b>Criollo:</b> hijo de españoles nacido en América. <b>Insurgente:</b> quien luchaba por el cambio. <b>Realista:</b> defensor de la Corona.</p></div>
+<div class="card"><h3>🕊️ Reconocimiento</h3><p>España reconoció formalmente la independencia en 1836.</p></div>
+</div>
+</section>
+</main>
+
+<footer>
+<p><a href="#inicio">Inicio</a><a href="#historia">Historia</a><a href="#linea">Cronología</a><a href="#personajes">Personajes</a><a href="#datos">Datos</a></p>
+<p>Material educativo de divulgación. Para profundizar, consulta al INEHRM y el Archivo General de la Nación.</p>
+</footer>
+<script>
+const $=s=>document.querySelectorAll(s),m=document.getElementById('menu'),ul=document.querySelector('nav ul'),mas=document.getElementById('mas');
+let filtro='todos',todos=false;
+m.onclick=()=>m.setAttribute('aria-expanded',ul.classList.toggle('abierto'));
+$('nav a').forEach(a=>a.addEventListener('click',()=>{ul.classList.remove('abierto');m.setAttribute('aria-expanded','false')}));
+function pintar(){$('.p').forEach(c=>c.hidden=filtro==='todos'?(!todos&&c.classList.contains('extra')):!c.dataset.c.includes(filtro));mas.hidden=filtro!=='todos';mas.textContent=todos?'Ver menos':'Ver más personajes';mas.setAttribute('aria-expanded',todos)}
+$('.filtros button').forEach(b=>b.onclick=()=>{filtro=b.dataset.f;$('.filtros button').forEach(x=>x.setAttribute('aria-pressed',x===b));pintar()});
+mas.onclick=()=>{todos=!todos;pintar()};
+if('IntersectionObserver'in window){const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)$('nav ul a').forEach(a=>a.classList.toggle('on',a.hash==='#'+e.target.id))}),{rootMargin:'-40% 0px -55%'});$('section').forEach(s=>o.observe(s))}
+</script>
+</body>
+</html>
